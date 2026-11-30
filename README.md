@@ -20,8 +20,8 @@ Hospedado no GitHub Pages, branch `main`, diretório `/` (root).
 Número e mensagem curta no topo de `script.js`:
 
 ```js
-const WHATSAPP_NUMBER = "5513955488379";
-const WHATSAPP_DISPLAY = "+55 (13) 95548-8379";
+const WHATSAPP_NUMBER = "551127709549";
+const WHATSAPP_DISPLAY = "11 2770-9549";
 const SIMPLE_MESSAGE = "…";
 ```
 
@@ -30,7 +30,7 @@ O CTA **“Quero conversar com a Vista”** abre um painel com duas opções:
 1. **Oi, quero conhecer** — envia `SIMPLE_MESSAGE` direto no WhatsApp.
 2. **Enviar informações para você se organizar** — abre campos opcionais de nome, negócio, objetivo, prazo, detalhe e investimento; `buildDetailedMessage()` monta o texto final com só o que foi preenchido.
 
-As duas opções terminam sempre no mesmo número, com link público `https://wa.me/5513955488379?text=…`. O selo “Estamos em promoção” aparece no hero e também no rodapé do painel.
+As duas opções terminam sempre no mesmo número, com link público `https://wa.me/551127709549?text=…`. O selo “Estamos em promoção” aparece no hero e também no rodapé do painel.
 
 ## História da Vistanology
 

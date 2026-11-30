@@ -1,8 +1,8 @@
 (() => {
   "use strict";
 
-  const WHATSAPP_NUMBER = "5513955488379";
-  const WHATSAPP_DISPLAY = "+55 (13) 95548-8379";
+  const WHATSAPP_NUMBER = "551127709549";
+  const WHATSAPP_DISPLAY = "11 2770-9549";
   const SIMPLE_MESSAGE =
     "Oi, quero conhecer! Vim pelo convite da Vistanology e vi que estão em promoção. Gostaria de conversar sobre criar um sistema ou landing page para o meu negócio e saber as condições. Obrigado!";
 
